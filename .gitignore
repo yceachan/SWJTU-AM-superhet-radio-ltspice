@@ -1,0 +1,16 @@
+# LTspice simulation outputs
+*.raw
+*.op.raw
+*.log
+*.net
+*.fft
+*.imp
+*.db
+*.fail
+
+# Python / OS / Editor artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.tmp
