@@ -8,8 +8,8 @@
 
 | Lab | 实验内容 | 实验讲义 (`docs/`) | 方案与笔记 |
 | :--- | :--- | :--- | :--- |
-| Lab 1 | 高频小信号单调谐放大器（有损槽路建模与 LC 调谐） | [实验一.pdf](./docs/实验一.pdf) | [跳转 Lab1](#lab1) |
-| Lab 2 | 高频 Clapp 振荡器（负导纳分析、偏置选参与补偿调谐） | [实验二 振荡电路设计与实验.docx](./docs/实验二%20振荡电路设计与实验.docx) | [跳转 Lab2](#lab2) |
+| Lab 1 | 1 MHz 单调谐高频小信号放大器（`220 μH ∥ 100 pF + 10 pF` 轻耦合，有损槽路建模） | [实验一.pdf](./docs/实验一.pdf) | [跳转 Lab1](#lab1) |
+| Lab 2 | 1.465 MHz 共基极 Colpitts 本振与 Clapp 负导纳分析 | [实验二 振荡电路设计与实验.docx](./docs/实验二%20振荡电路设计与实验.docx) | [跳转 Lab2](#lab2) |
 | Lab 3 | 465 kHz 单管 BJT 混频器（变频、选频解耦与地弹排障） | [实验三及实验报告要求.docx](./docs/实验三及实验报告要求.docx) | [跳转 Lab3](#lab3) |
 | Lab 4 | 1065 kHz 集电极调幅与 465 kHz 二极管包络检波 | [实验四.pdf](./docs/实验四.pdf) | [跳转 Lab4](#lab4) |
 | Lab 5 | AM 超外差接收机系统级联（级间解耦与 OTL 功放拓展） | [第五个实验要求.docx](./docs/第五个实验要求.docx) | [跳转 Lab5](#lab5) |
@@ -44,17 +44,17 @@ Welcome studying under guidance of Agents, refuse using agent one shot to comple
 
 ### Lab1
 
-- Design files: [lab1_board_lossy_amp.asc](./schematics/lab1/lab1_board_lossy_amp.asc) (面包板有损上板版) | [lab1_ideal_amp.asc](./schematics/lab1/lab1_ideal_amp.asc) (理想原型版)
-- Design notes: [面包板插入损耗与有损仿真方法论](./notes/sharpen-view/02-breadboard-loss-and-lossy-sim-methodology.md) | [基于 DDS 近恒流激励的 LC 整定调谐](./notes/sharpen-view/01-dds-constant-current-lc-tuning.md)
+- Design files: [lab1_rf_amp_1M.asc](./schematics/lab1/lab1_rf_amp_1M.asc) (`220 μH ∥ 100 pF`, `COUT = 10 pF`, `27 kΩ / 18 kΩ / 220 Ω`, 含理想与有损对比参数)
+- Design notes: [面包板插入损耗与有损仿真调试方法](./notes/sharpen-view/02-breadboard-loss-and-lossy-sim-methodology.md) | [基于 DDS 近恒流激励的 LC 调谐方法](./notes/sharpen-view/01-dds-constant-current-lc-tuning.md)
 
-![Lab1 高频小信号单调谐放大电路原理图](./assets/schematics/lab1_board_schematic.png)
+![Lab1 1 MHz 单调谐高频小信号放大器原理图](./assets/schematics/lab1_rf_amp_1M.png)
 
 ### Lab2
 
-- Design files: [lab2_clapp_closed_loop.asc](./schematics/lab2/lab2_clapp_closed_loop.asc) (电阻供电闭环) | [lab2_clapp_open_loop.asc](./schematics/lab2/lab2_clapp_open_loop.asc) (开环增益) | [lab2_clapp_choke.asc](./schematics/lab2/lab2_clapp_choke.asc) (高频扼流圈供电) | [neg_admittance/](./schematics/lab2/neg_admittance/) (ADI 单端口负导纳测试与两组选值对照)
-- Design notes: [Clapp 负导纳分析、偏置选参与补偿调谐](./notes/sharpen-view/03-clapp-negative-resistance-and-bias-tuning.md)
+- Design files: [lab2_colpitts_1465k.asc](./schematics/lab2/lab2_colpitts_1465k.asc) (1.465 MHz 共基极 Colpitts 实装方案，`4.7 μH` 含 `2 Ω` 损耗) | [neg_admittance/](./schematics/lab2/neg_admittance/) (ADI 单端口负导纳测试与 Clapp 两组选值对照)
+- Design notes: [高频振荡器的负导纳分析、偏置选参与调谐方法](./notes/sharpen-view/03-clapp-negative-resistance-and-bias-tuning.md)
 
-![Lab2 电阻供电 Clapp 高频振荡电路原理图](./assets/schematics/lab2_clapp_schematic.png)
+![Lab2 1.465 MHz 共基极 Colpitts 振荡电路原理图](./assets/schematics/lab2_colpitts_1465k.png)
 
 ### Lab3
 

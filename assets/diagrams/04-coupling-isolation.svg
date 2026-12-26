@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 812 316" width="812" height="316">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b45309"/>
+    </marker>
+    <style>
+      .bg { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1.2; }
+      .wire { fill: none; stroke: #1e293b; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-thin { fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { fill: none; stroke: #94a3b8; stroke-width: 1.2; stroke-dasharray: 5 4; }
+      .box { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.3; }
+      .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.3; }
+      .box-amber { fill: #fffbeb; stroke: #d97706; stroke-width: 1.3; }
+      .box-slate { fill: #f1f5f9; stroke: #64748b; stroke-width: 1.3; }
+      .title { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+      .lbl { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+      .sub { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 11px; fill: #475569; }
+      .mono { font-family: Consolas, "Courier New", monospace; font-size: 11.5px; fill: #0f172a; }
+      .teal { fill: #0f766e; font-weight: 700; }
+      .amber { fill: #b45309; font-weight: 700; }
+      .red { fill: #dc2626; }
+      .node { fill: #1e293b; }
+      .node-open { fill: #ffffff; stroke: #1e293b; stroke-width: 1.8; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="1" y="1" width="810" height="314" rx="8"/>
+  <text class="title" x="20" y="28">弱电容耦合与射随器缓冲的等效电路对比</text>
+  <rect class="box-teal" x="18" y="46" width="380" height="252" rx="7"/>
+  <text class="lbl teal" x="32" y="70">方式 A：22 pF 弱电容耦合（串转并阻抗变换）</text>
+  <text class="mono" x="30" y="114">LO 槽路</text>
+  <line class="wire" x1="84" y1="110" x2="108" y2="110"/>
+  <line class="wire" x1="108" y1="110" x2="121.0" y2="110"/>
+  <line class="wire" x1="121.0" y1="99" x2="121.0" y2="121"/>
+  <line class="wire" x1="129.0" y1="99" x2="129.0" y2="121"/>
+  <line class="wire" x1="129.0" y1="110" x2="142" y2="110"/>
+
+  <text class="mono teal" x="102" y="92">C8=22pF</text>
+  <text class="sub" x="96" y="138">|Xc|≈4.8kΩ</text>
+  <line class="wire" x1="142" y1="110" x2="174" y2="110"/>
+  <line class="wire" x1="174" y1="110" x2="174" y2="118.0"/>
+  <rect x="167.5" y="118.0" width="13" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <line class="wire" x1="174" y1="150.0" x2="174" y2="158"/>
+
+  <text class="mono" x="186" y="136">Rin</text>
+  <text class="sub" x="186" y="151">1 kΩ</text>
+  <line class="wire" x1="174" y1="158" x2="174" y2="167"/>
+  <line class="wire" x1="164" y1="167" x2="184" y2="167"/>
+  <line class="wire" x1="168" y1="172" x2="180" y2="172"/>
+  <line class="wire" x1="171.5" y1="177" x2="176.5" y2="177"/>
+
+  <line x1="224" y1="134" x2="254" y2="134" stroke="#0f766e" stroke-width="1.8" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+  <text class="sub teal" x="226" y="124">等效</text>
+  <line class="wire" x1="274" y1="110" x2="354" y2="110"/>
+  <circle class="node" cx="290" cy="110" r="3"/>
+  <line class="wire" x1="290" y1="110" x2="290" y2="118.0"/>
+  <rect x="283.5" y="118.0" width="13" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <line class="wire" x1="290" y1="150.0" x2="290" y2="158"/>
+
+  <line class="wire" x1="354" y1="110" x2="354" y2="130.0"/>
+  <line class="wire" x1="343" y1="130.0" x2="365" y2="130.0"/>
+  <line class="wire" x1="343" y1="138.0" x2="365" y2="138.0"/>
+  <line class="wire" x1="354" y1="138.0" x2="354" y2="158"/>
+
+  <line class="wire" x1="290" y1="158" x2="354" y2="158"/>
+  <line class="wire" x1="322" y1="158" x2="322" y2="167"/>
+  <line class="wire" x1="312" y1="167" x2="332" y2="167"/>
+  <line class="wire" x1="316" y1="172" x2="328" y2="172"/>
+  <line class="wire" x1="319.5" y1="177" x2="324.5" y2="177"/>
+
+  <text class="mono teal" x="260" y="200">Rp'≈24kΩ</text>
+  <text class="mono" x="330" y="200">Cp'≤22pF</text>
+  <text class="sub" x="32" y="234">• 本振端：等效负载放大 1+(Xc/Rin)² 倍，保住 Q 值</text>
+  <text class="sub" x="32" y="256">• 混频端：容抗分压约 0.2×，控制注入并减本振泄漏</text>
+  <text class="sub" x="32" y="278">• 特点：无需电源与有源管，代价是必然有幅值衰减</text>
+  <rect class="box-amber" x="414" y="46" width="380" height="252" rx="7"/>
+  <text class="lbl amber" x="428" y="70">方式 B：共集电极射随器缓冲（有源单向隔离）</text>
+  <text class="mono" x="428" y="138">前级</text>
+  <line class="wire" x1="460" y1="134" x2="480" y2="134"/>
+  <line class="wire" x1="480" y1="134" x2="492.0" y2="134"/>
+  <line class="wire" x1="492.0" y1="123" x2="492.0" y2="145"/>
+  <line class="wire" x1="500.0" y1="123" x2="500.0" y2="145"/>
+  <line class="wire" x1="500.0" y1="134" x2="512" y2="134"/>
+
+  <line class="wire" x1="512" y1="134" x2="546" y2="134"/>
+  <circle cx="568" cy="134" r="17" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <line class="wire" x1="546" y1="134" x2="562" y2="134"/>
+  <line class="wire" x1="562" y1="124" x2="562" y2="144" stroke-width="2.3"/>
+  <line class="wire" x1="562" y1="129" x2="581" y2="119"/>
+  <line class="wire" x1="581" y1="119" x2="581" y2="110"/>
+  <line class="wire" x1="562" y1="139" x2="581" y2="149"/>
+  <line class="wire" x1="581" y1="149" x2="581" y2="158"/>
+  <polygon points="578,147 570,146 574,140" fill="#1e293b"/>
+
+  <text class="mono" x="590" y="96">VCC</text>
+  <line class="wire" x1="581" y1="110" x2="581" y2="94"/>
+  <line class="wire" x1="569" y1="94" x2="593" y2="94"/>
+  <line class="wire" x1="581" y1="158" x2="581" y2="164"/>
+  <circle class="node" cx="581" cy="162" r="3"/>
+  <line class="wire" x1="581" y1="162" x2="581" y2="163.0"/>
+  <rect x="574.5" y="163.0" width="13" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <line class="wire" x1="581" y1="195.0" x2="581" y2="196"/>
+
+  <text class="mono" x="552" y="184">Re</text>
+  <line class="wire" x1="581" y1="196" x2="581" y2="205"/>
+  <line class="wire" x1="571" y1="205" x2="591" y2="205"/>
+  <line class="wire" x1="575" y1="210" x2="587" y2="210"/>
+  <line class="wire" x1="578.5" y1="215" x2="583.5" y2="215"/>
+
+  <line class="wire" x1="581" y1="162" x2="622" y2="162"/>
+  <line class="wire" x1="622" y1="162" x2="632.0" y2="162"/>
+  <rect x="632.0" y="155.5" width="32" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <line class="wire" x1="664.0" y1="162" x2="674" y2="162"/>
+
+  <text class="mono amber" x="616" y="146">R_lo / 直耦</text>
+  <line class="wire" x1="674" y1="162" x2="718" y2="162" marker-end="url(#arr)"/>
+  <text class="mono" x="726" y="166">后级</text>
+  <text class="mono amber" x="464" y="114">Rin ≈ βRe</text>
+  <text class="mono amber" x="618" y="188">Ro ≈ re + Rth/β</text>
+  <text class="sub" x="428" y="234">• 单向隔离：阻断非线性脉冲反灌，消除本振频偏</text>
+  <text class="sub" x="428" y="256">• 增益约 1：几乎无幅值损失，还可直耦提供直流偏置</text>
+  <text class="sub" x="428" y="278">• 适用：本振缓冲 Q3、中放接检波 Q6、调幅供电 Q2</text>
+</svg>

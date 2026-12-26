@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 758 184" width="758" height="184">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b45309"/>
+    </marker>
+    <style>
+      .bg { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1.2; }
+      .wire { fill: none; stroke: #1e293b; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-thin { fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { fill: none; stroke: #94a3b8; stroke-width: 1.2; stroke-dasharray: 5 4; }
+      .box { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.3; }
+      .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.3; }
+      .box-amber { fill: #fffbeb; stroke: #d97706; stroke-width: 1.3; }
+      .box-slate { fill: #f1f5f9; stroke: #64748b; stroke-width: 1.3; }
+      .title { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+      .lbl { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+      .sub { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 11px; fill: #475569; }
+      .mono { font-family: Consolas, "Courier New", monospace; font-size: 11.5px; fill: #0f172a; }
+      .teal { fill: #0f766e; font-weight: 700; }
+      .amber { fill: #b45309; font-weight: 700; }
+      .red { fill: #dc2626; }
+      .node { fill: #1e293b; }
+      .node-open { fill: #ffffff; stroke: #1e293b; stroke-width: 1.8; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="1" y="1" width="756" height="182" rx="8"/>
+  <text class="title" x="20" y="28">大信号激励下的发射结单向整流与自给偏置过程</text>
+  <rect class="box" x="22" y="50" width="152" height="66" rx="7"/>
+  <text class="lbl" x="34" y="77">大信号正弦激励</text>
+  <text class="sub" x="34" y="99">UL ≫ UT（本振/载波）</text>
+  <rect class="box-amber" x="204" y="50" width="166" height="66" rx="7"/>
+  <text class="lbl" x="216" y="77">隔直电容 + 发射结</text>
+  <text class="sub" x="216" y="99">单向导电产生直流 I0</text>
+  <rect class="box-slate" x="400" y="50" width="162" height="66" rx="7"/>
+  <text class="lbl" x="412" y="77">外接电阻 RB / RE</text>
+  <text class="sub" x="412" y="99">产生反向压降 ΔV=I0·R</text>
+  <rect class="box-teal" x="592" y="50" width="144" height="66" rx="7"/>
+  <text class="lbl" x="604" y="77">工作点自动偏移</text>
+  <text class="sub" x="604" y="99">导通半角 θ 收窄</text>
+  <line x1="174" y1="83" x2="200" y2="83" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="370" y1="83" x2="396" y2="83" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="562" y1="83" x2="588" y2="83" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+  <path d="M 664 116 L 664 146 L 287 146 L 287 120" fill="none" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arr-teal)"/>
+  <text class="sub teal" x="306" y="168">自动稳幅 (Lab 2) / 抬升 VE (Lab 3) / 压死丙类管 (Lab 4 须用 50 Ω 低阻接地)</text>
+</svg>

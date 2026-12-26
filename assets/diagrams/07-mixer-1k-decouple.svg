@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 208" width="736" height="208">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b45309"/>
+    </marker>
+    <style>
+      .bg { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1.2; }
+      .wire { fill: none; stroke: #1e293b; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-thin { fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { fill: none; stroke: #94a3b8; stroke-width: 1.2; stroke-dasharray: 5 4; }
+      .box { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.3; }
+      .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.3; }
+      .box-amber { fill: #fffbeb; stroke: #d97706; stroke-width: 1.3; }
+      .box-slate { fill: #f1f5f9; stroke: #64748b; stroke-width: 1.3; }
+      .title { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+      .lbl { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+      .sub { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 11px; fill: #475569; }
+      .mono { font-family: Consolas, "Courier New", monospace; font-size: 11.5px; fill: #0f172a; }
+      .teal { fill: #0f766e; font-weight: 700; }
+      .amber { fill: #b45309; font-weight: 700; }
+      .red { fill: #dc2626; }
+      .node { fill: #1e293b; }
+      .node-open { fill: #ffffff; stroke: #1e293b; stroke-width: 1.8; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="1" y="1" width="734" height="206" rx="8"/>
+  <text class="title" x="20" y="28">1 kΩ 电阻替换法：把“混频产流”和“槽路选频”分开验证</text>
+  <rect class="box-slate" x="24" y="72" width="186" height="96" rx="7"/>
+  <text class="lbl" x="38" y="102">集电极脉冲电流 iC(t)</text>
+  <text class="sub" x="38" y="124">465 kHz 差频 (1×)</text>
+  <text class="sub" x="38" y="144">1530 kHz 本振 (5.7–10×)</text>
+  <rect class="box-amber" x="266" y="48" width="446" height="62" rx="7"/>
+  <text class="lbl amber" x="280" y="73">测试态：1 kΩ 电阻负载（各频率同见 909 Ω）</text>
+  <text class="sub" x="280" y="96">由 FFT 反推 465 kHz 差频电流 124–156 μApp，先确认管子工作正常</text>
+  <rect class="box-teal" x="266" y="128" width="446" height="62" rx="7"/>
+  <text class="lbl teal" x="280" y="153">工作态：100 μH ∥ 1.47 nF 高特性阻抗槽路</text>
+  <text class="sub" x="280" y="176">465 kHz 呈 4–5 kΩ 高阻，1530 kHz 呈低阻 → 实测输出 688 mVpp</text>
+  <path d="M 210 108 L 238 108 L 238 79 L 262 79" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+  <path d="M 210 132 L 238 132 L 238 159 L 262 159" fill="none" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+</svg>

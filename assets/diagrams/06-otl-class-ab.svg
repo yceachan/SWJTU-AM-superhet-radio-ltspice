@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 772 352" width="772" height="352">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b45309"/>
+    </marker>
+    <style>
+      .bg { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1.2; }
+      .wire { fill: none; stroke: #1e293b; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-thin { fill: none; stroke: #475569; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { fill: none; stroke: #94a3b8; stroke-width: 1.2; stroke-dasharray: 5 4; }
+      .box { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.3; }
+      .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.3; }
+      .box-amber { fill: #fffbeb; stroke: #d97706; stroke-width: 1.3; }
+      .box-slate { fill: #f1f5f9; stroke: #64748b; stroke-width: 1.3; }
+      .title { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+      .lbl { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+      .sub { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 11px; fill: #475569; }
+      .mono { font-family: Consolas, "Courier New", monospace; font-size: 11.5px; fill: #0f172a; }
+      .teal { fill: #0f766e; font-weight: 700; }
+      .amber { fill: #b45309; font-weight: 700; }
+      .red { fill: #dc2626; }
+      .node { fill: #1e293b; }
+      .node-open { fill: #ffffff; stroke: #1e293b; stroke-width: 1.8; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="1" y="1" width="770" height="350" rx="8"/>
+  <text class="title" x="20" y="28">3 V 单电源甲乙类 OTL 功放与射随推动级电路</text>
+  <rect class="box-teal" x="332" y="72" width="112" height="234" rx="6"/>
+  <text class="sub teal" x="348" y="336">甲乙类偏置串</text>
+  <line class="wire" x1="160" y1="54" x2="546" y2="54"/>
+  <text class="mono teal" x="330" y="46">VCC = 3.0 V</text>
+  <text class="mono" x="24" y="142">Q7 音频</text>
+  <line class="wire" x1="78" y1="138" x2="124" y2="138"/>
+  <circle cx="146" cy="138" r="17" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <line class="wire" x1="124" y1="138" x2="140" y2="138"/>
+  <line class="wire" x1="140" y1="128" x2="140" y2="148" stroke-width="2.3"/>
+  <line class="wire" x1="140" y1="133" x2="159" y2="123"/>
+  <line class="wire" x1="159" y1="123" x2="159" y2="114"/>
+  <line class="wire" x1="140" y1="143" x2="159" y2="153"/>
+  <line class="wire" x1="159" y1="153" x2="159" y2="162"/>
+  <polygon points="156,151 148,150 152,144" fill="#1e293b"/>
+
+  <text class="lbl" x="96" y="106">Q8 推动</text>
+  <line class="wire" x1="159" y1="114" x2="159" y2="54"/>
+  <circle class="node" cx="159" cy="54" r="3"/>
+  <line class="wire" x1="159" y1="162" x2="159" y2="190"/>
+  <circle class="node" cx="159" cy="182" r="3"/>
+  <line class="wire" x1="159" y1="190" x2="159" y2="200.0"/>
+  <rect x="152.5" y="200.0" width="13" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <line class="wire" x1="159" y1="232.0" x2="159" y2="242"/>
+
+  <text class="mono amber" x="72" y="216">R25=220Ω</text>
+  <text class="sub amber" x="72" y="232">(5.56 mA)</text>
+  <line class="wire" x1="159" y1="242" x2="159" y2="314"/>
+  <line class="wire" x1="159" y1="182" x2="212" y2="182"/>
+  <line class="wire" x1="212" y1="132" x2="212" y2="236"/>
+  <circle class="node" cx="212" cy="182" r="3"/>
+  <line class="wire" x1="212" y1="132" x2="231.0" y2="132"/>
+  <line class="wire" x1="231.0" y1="121" x2="231.0" y2="143"/>
+  <line class="wire" x1="239.0" y1="121" x2="239.0" y2="143"/>
+  <line class="wire" x1="239.0" y1="132" x2="258" y2="132"/>
+
+  <text class="mono" x="210" y="114">C20 10μF</text>
+  <line class="wire" x1="212" y1="236" x2="231.0" y2="236"/>
+  <line class="wire" x1="231.0" y1="225" x2="231.0" y2="247"/>
+  <line class="wire" x1="239.0" y1="225" x2="239.0" y2="247"/>
+  <line class="wire" x1="239.0" y1="236" x2="258" y2="236"/>
+
+  <text class="mono" x="210" y="262">C21 10μF</text>
+  <line class="wire" x1="258" y1="132" x2="376" y2="132"/>
+  <line class="wire" x1="258" y1="236" x2="376" y2="236"/>
+  <text class="mono teal" x="256" y="186">VBB=1.31V</text>
+  <circle class="node" cx="376" cy="54" r="3"/>
+  <line class="wire" x1="376" y1="54" x2="376" y2="76"/>
+  <line class="wire" x1="376" y1="76" x2="376" y2="88.0"/>
+  <rect x="369.5" y="88.0" width="13" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <line class="wire" x1="376" y1="120.0" x2="376" y2="132"/>
+
+  <text class="mono" x="392" y="108">560Ω</text>
+  <circle class="node" cx="376" cy="132" r="3.2"/>
+  <line class="wire" x1="376" y1="132" x2="376" y2="142.0"/>
+  <polygon points="369,142.0 383,142.0 376,154.0" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <line class="wire" x1="369" y1="154.0" x2="383" y2="154.0"/>
+  <line class="wire" x1="376" y1="154.0" x2="376" y2="164"/>
+
+  <text class="mono" x="392" y="152">D2</text>
+  <line class="wire" x1="376" y1="164" x2="376" y2="168.0"/>
+  <rect x="369.5" y="168.0" width="13" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <line class="wire" x1="376" y1="200.0" x2="376" y2="204"/>
+
+  <text class="mono teal" x="392" y="188">68Ω</text>
+  <line class="wire" x1="376" y1="204" x2="376" y2="214.0"/>
+  <polygon points="369,214.0 383,214.0 376,226.0" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <line class="wire" x1="369" y1="226.0" x2="383" y2="226.0"/>
+  <line class="wire" x1="376" y1="226.0" x2="376" y2="236"/>
+
+  <text class="mono" x="392" y="224">D3</text>
+  <circle class="node" cx="376" cy="236" r="3.2"/>
+  <line class="wire" x1="376" y1="236" x2="376" y2="251.0"/>
+  <rect x="369.5" y="251.0" width="13" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <line class="wire" x1="376" y1="283.0" x2="376" y2="298"/>
+
+  <text class="mono" x="392" y="272">560Ω</text>
+  <line class="wire" x1="376" y1="298" x2="376" y2="314"/>
+  <line class="wire" x1="376" y1="132" x2="510" y2="132"/>
+  <circle cx="532" cy="132" r="17" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <line class="wire" x1="510" y1="132" x2="526" y2="132"/>
+  <line class="wire" x1="526" y1="122" x2="526" y2="142" stroke-width="2.3"/>
+  <line class="wire" x1="526" y1="127" x2="545" y2="117"/>
+  <line class="wire" x1="545" y1="117" x2="545" y2="108"/>
+  <line class="wire" x1="526" y1="137" x2="545" y2="147"/>
+  <line class="wire" x1="545" y1="147" x2="545" y2="156"/>
+  <polygon points="542,145 534,144 538,138" fill="#1e293b"/>
+
+  <text class="lbl" x="558" y="122">Q9 (SS9013)</text>
+  <line class="wire" x1="545" y1="108" x2="545" y2="54"/>
+  <circle class="node" cx="545" cy="54" r="3"/>
+  <line class="wire" x1="376" y1="236" x2="510" y2="236"/>
+  <circle cx="532" cy="236" r="17" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <line class="wire" x1="510" y1="236" x2="526" y2="236"/>
+  <line class="wire" x1="526" y1="226" x2="526" y2="246" stroke-width="2.3"/>
+  <line class="wire" x1="526" y1="231" x2="545" y2="221"/>
+  <line class="wire" x1="545" y1="221" x2="545" y2="212"/>
+  <line class="wire" x1="526" y1="241" x2="545" y2="251"/>
+  <line class="wire" x1="545" y1="251" x2="545" y2="260"/>
+  <polygon points="531,243 539,244 535,250" fill="#1e293b"/>
+
+  <text class="lbl" x="558" y="254">Q10 (SS9012)</text>
+  <line class="wire" x1="545" y1="260" x2="545" y2="314"/>
+  <line class="wire" x1="545" y1="156" x2="545" y2="212"/>
+  <circle class="node" cx="545" cy="184" r="3.5"/>
+  <text class="mono teal" x="556" y="174">otl_mid</text>
+  <text class="sub teal" x="556" y="202">1.507 V</text>
+  <line class="wire" x1="545" y1="184" x2="626" y2="184"/>
+  <line class="wire" x1="626" y1="184" x2="644.0" y2="184"/>
+  <line class="wire" x1="644.0" y1="173" x2="644.0" y2="195"/>
+  <line class="wire" x1="652.0" y1="173" x2="652.0" y2="195"/>
+  <line class="wire" x1="652.0" y1="184" x2="670" y2="184"/>
+
+  <text class="mono" x="618" y="164">C22 220μF</text>
+  <text class="sub" x="622" y="212">fL ≈ 90 Hz</text>
+  <line class="wire" x1="670" y1="184" x2="710" y2="184"/>
+  <line class="wire" x1="710" y1="184" x2="710" y2="198.0"/>
+  <rect x="703.5" y="198.0" width="13" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <line class="wire" x1="710" y1="230.0" x2="710" y2="244"/>
+
+  <text class="mono" x="724" y="216">RL</text>
+  <text class="mono" x="724" y="232">8 Ω</text>
+  <line class="wire" x1="710" y1="244" x2="710" y2="314"/>
+  <line class="wire" x1="159" y1="314" x2="710" y2="314"/>
+  <circle class="node" cx="376" cy="314" r="3"/>
+  <circle class="node" cx="545" cy="314" r="3"/>
+  <line class="wire" x1="460" y1="314" x2="460" y2="323"/>
+  <line class="wire" x1="450" y1="323" x2="470" y2="323"/>
+  <line class="wire" x1="454" y1="328" x2="466" y2="328"/>
+  <line class="wire" x1="457.5" y1="333" x2="462.5" y2="333"/>
+
+</svg>
