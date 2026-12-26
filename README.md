@@ -4,7 +4,15 @@
 
 《SWJTU-通信电路》的实验课程，会深入应用 BJT 管，搭建 AM 超外差架构的面包板电路。然而，理论课程缺乏对超外差的细致讲解；实验室电路与测量条件比较差（面包板高插入损耗；色环电感与陶瓷电容 Q 值和标准性较差；示波器只有 BNC 1x 转鳄鱼夹的高耦合电容探头）。
 
-故而，在此开源一套基于 LTspice 的电路方案，每份电路都是实物调试过的，并附带电路原理与调试的应用笔记分享。本项目采用 [MIT License](./LICENSE) 开源。
+故而，在此开源一套基于 LTspice 的电路方案，每份电路都是实物调试过的，并附带电路原理与调试的应用笔记分享。
+
+| Lab | 实验内容 | 实验讲义 (`docs/`) | 方案与笔记 |
+| :--- | :--- | :--- | :--- |
+| Lab 1 | 高频小信号单调谐放大器（有损槽路建模与 LC 调谐） | [实验一.pdf](./docs/实验一.pdf) | [跳转 Lab1](#lab1) |
+| Lab 2 | 高频 Clapp 振荡器（负导纳分析、偏置选参与补偿调谐） | [实验二 振荡电路设计与实验.docx](./docs/实验二%20振荡电路设计与实验.docx) | [跳转 Lab2](#lab2) |
+| Lab 3 | 465 kHz 单管 BJT 混频器（变频、选频解耦与地弹排障） | [实验三及实验报告要求.docx](./docs/实验三及实验报告要求.docx) | [跳转 Lab3](#lab3) |
+| Lab 4 | 1065 kHz 集电极调幅与 465 kHz 二极管包络检波 | [实验四.pdf](./docs/实验四.pdf) | [跳转 Lab4](#lab4) |
+| Lab 5 | AM 超外差接收机系统级联（级间解耦与 OTL 功放拓展） | [第五个实验要求.docx](./docs/第五个实验要求.docx) | [跳转 Lab5](#lab5) |
 
 - Why LTspice ?
   - ADI 出品，开源免费，Wine 友好，随安装分发 MCP，对 SPICE 仿真有很好的底层认知，方便进阶 PCB 设计与 Cadence 集成电路的仿真。
@@ -64,7 +72,7 @@ Welcome studying under guidance of Agents, refuse using agent one shot to comple
 
 ![Lab4 465 kHz 二极管峰值包络检波原理图](./assets/schematics/lab4_demod_schematic.png)
 
-## Lab5
+### Lab5
 
 系统级联，前后级输入输出电阻与寄生电容互相耦合，是一个复杂的电路工程问题。本项目给出射随器解耦，22 pF 弱耦合，与 OTL 甲乙类功放等视野拓展，不附带完整仿真工程。
 
@@ -77,3 +85,7 @@ Welcome studying under guidance of Agents, refuse using agent one shot to comple
 - [BJT 的尖峰脉冲电流序列与非线性性质](./notes/theory/02-bjt-current-pulses-and-nonlinearity.md)
 - [BJT 的过压驱动与集电极调制性质](./notes/theory/03-overdriven-bjt-collector-modulation.md)
 - [BJT 的时变跨导与混频原理](./notes/theory/04-bjt-time-varying-gm-and-mixing.md)
+
+## License
+
+本项目采用 [MIT License](./LICENSE) 开源。
