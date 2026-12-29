@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="504" viewBox="0 0 1240 504">
+<title>7.14 (a)    FM 双失谐鉴频 · a-FM.asc</title><rect width="1240" height="504" fill="white"/>
+<text x="22" y="34" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" fill="#172537" text-anchor="start" font-weight="700">7.14  (a)    FM 双失谐鉴频</text>
+<text x="1214" y="33" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#526073" text-anchor="end" font-weight="400">上回路调高，下回路调低</text>
+<path d="M20 52L1220 52" stroke="#ccd5e0" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(9,-87)">
+<path d="M63 285L63 312" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63 366L63 388" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63 388h-13l13 15 13 -15Z" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="63" cy="339" r="28" fill="#123f8e"/>
+<circle cx="63" cy="339" r="25" fill="white"/>
+<path d="M46 339q8.5 -21 17 0t17 0" stroke="#123f8e" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="63" y="274" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#006d8c" text-anchor="middle" font-weight="700">df_in_kHz</text>
+<text x="101" y="346" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" fill="#172537" text-anchor="start" font-weight="700">Bdf</text>
+</g>
+<path d="M215 180L215 225" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M215 279L215 324" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M215 324h-13l13 15 13 -15Z" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="215" cy="252" r="28" fill="#123f8e"/>
+<circle cx="215" cy="252" r="25" fill="white"/>
+<path d="M198 252q8.5 -21 17 0t17 0" stroke="#123f8e" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="215" y="169" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#006d8c" text-anchor="middle" font-weight="700">rf</text>
+<text x="253" y="259" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" fill="#172537" text-anchor="start" font-weight="700">Brf</text>
+<path d="M215 180L363 180" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M215 324L363 324" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="215" cy="324" r="4.7" fill="#123f8e"/>
+<path d="M363 180L363 208" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M363 296L363 324" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M363 208c-21 0 -21 22 0 22c-21 0 -21 22 0 22c-21 0 -21 22 0 22c-21 0 -21 22 0 22" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="374" cy="200" r="4.6" fill="#172537"/>
+<text x="322" y="259" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#172537" text-anchor="middle" font-weight="700">Lp</text>
+<path d="M437 102L437 133" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M437 221L437 252" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M437 133c21 0 21 22 0 22c21 0 21 22 0 22c21 0 21 22 0 22c21 0 21 22 0 22" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="426" cy="125" r="4.6" fill="#172537"/>
+<text x="478" y="184" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#172537" text-anchor="middle" font-weight="700">L1</text>
+<path d="M437 252L437 283" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M437 371L437 402" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M437 283c21 0 21 22 0 22c21 0 21 22 0 22c21 0 21 22 0 22c21 0 21 22 0 22" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="426" cy="275" r="4.6" fill="#172537"/>
+<text x="478" y="334" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#172537" text-anchor="middle" font-weight="700">L2</text>
+<text x="400" y="258" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#526073" text-anchor="middle" font-weight="700">K</text>
+<path d="M606 102V171m-18 0h36m0 12h-36m18 0V252" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="633" y="173" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#172537" text-anchor="start" font-weight="700">C1</text>
+<text x="633" y="198" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#075bcc" text-anchor="start" font-weight="400">f₀₁</text>
+<path d="M606 252V321m-18 0h36m0 12h-36m18 0V402" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="633" y="323" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#172537" text-anchor="start" font-weight="700">C2</text>
+<text x="633" y="348" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#be3521" text-anchor="start" font-weight="400">f₀₂</text>
+<text x="546" y="131" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" fill="#075bcc" text-anchor="middle" font-weight="700">+</text>
+<text x="546" y="183" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#075bcc" text-anchor="middle" font-weight="700">uₛ₁</text>
+<text x="546" y="238" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" fill="#075bcc" text-anchor="middle" font-weight="700">−</text>
+<text x="546" y="281" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" fill="#be3521" text-anchor="middle" font-weight="700">+</text>
+<text x="546" y="333" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#be3521" text-anchor="middle" font-weight="700">uₛ₂</text>
+<text x="546" y="388" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" fill="#be3521" text-anchor="middle" font-weight="700">−</text>
+<path d="M437 102L752 102" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M784 102L1089 102" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M752 86v32l32 -16Z" stroke="#123f8e" stroke-width="2.7" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M784 86L784 118" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="768" y="77" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#172537" text-anchor="middle" font-weight="700">D1</text>
+<circle cx="606" cy="102" r="4.7" fill="#123f8e"/>
+<text x="606" y="90" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" fill="#075bcc" text-anchor="middle" font-weight="700">s1</text>
+<path d="M437 402L752 402" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M784 402L1089 402" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M752 386v32l32 -16Z" stroke="#123f8e" stroke-width="2.7" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M784 386L784 418" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="768" y="377" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#172537" text-anchor="middle" font-weight="700">D2</text>
+<circle cx="606" cy="402" r="4.7" fill="#123f8e"/>
+<text x="606" y="430" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" fill="#be3521" text-anchor="middle" font-weight="700">s2</text>
+<circle cx="437" cy="252" r="4.7" fill="#123f8e"/>
+<circle cx="606" cy="252" r="4.7" fill="#123f8e"/>
+<path d="M437 252L1089 252" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="754" y="240" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#934807" text-anchor="middle" font-weight="700">ct</text>
+<path d="M935 102V171m-18 0h36m0 12h-36m18 0V252" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="962" y="173" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#172537" text-anchor="start" font-weight="700">Ch1</text>
+<text x="962" y="198" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#526073" text-anchor="start" font-weight="400"></text>
+<path d="M1089 102V145l-10 8 20 8 -20 8 20 8 -20 8 20 8 -20 8 10 8V252" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1109" y="184" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" fill="#172537" text-anchor="start" font-weight="700">Rh1</text>
+<text x="861" y="131" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" fill="#075bcc" text-anchor="middle" font-weight="700">+</text>
+<text x="861" y="183" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#075bcc" text-anchor="middle" font-weight="700">U₁</text>
+<text x="861" y="238" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" fill="#075bcc" text-anchor="middle" font-weight="700">−</text>
+<path d="M935 252V321m-18 0h36m0 12h-36m18 0V402" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="962" y="323" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#172537" text-anchor="start" font-weight="700">Ch2</text>
+<text x="962" y="348" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#526073" text-anchor="start" font-weight="400"></text>
+<path d="M1089 252V295l-10 8 20 8 -20 8 20 8 -20 8 20 8 -20 8 10 8V402" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1109" y="334" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" fill="#172537" text-anchor="start" font-weight="700">Rh2</text>
+<text x="861" y="281" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" fill="#be3521" text-anchor="middle" font-weight="700">−</text>
+<text x="861" y="333" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#be3521" text-anchor="middle" font-weight="700">U₂</text>
+<text x="861" y="388" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" fill="#be3521" text-anchor="middle" font-weight="700">+</text>
+<circle cx="935" cy="102" r="4.7" fill="#123f8e"/>
+<circle cx="1089" cy="102" r="4.7" fill="#123f8e"/>
+<circle cx="935" cy="252" r="4.7" fill="#123f8e"/>
+<circle cx="1089" cy="252" r="4.7" fill="#123f8e"/>
+<circle cx="935" cy="402" r="4.7" fill="#123f8e"/>
+<circle cx="1089" cy="402" r="4.7" fill="#123f8e"/>
+<path d="M1089 402L1089 420" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1089 420h-13l13 15 13 -15Z" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1089" y="90" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#934807" text-anchor="middle" font-weight="700">out</text>
+<text x="1186" y="131" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" fill="#934807" text-anchor="middle" font-weight="700">+</text>
+<text x="1186" y="258" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#934807" text-anchor="middle" font-weight="700">uₒ</text>
+<text x="1186" y="388" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" fill="#934807" text-anchor="middle" font-weight="700">−</text>
+<path d="M1089 102L1186 102" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1186" cy="102" r="5" fill="#123f8e"/>
+<circle cx="1186" cy="102" r="2.5" fill="white"/>
+<path d="M1089 402L1186 402" stroke="#123f8e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1186" cy="402" r="5" fill="#123f8e"/>
+<circle cx="1186" cy="402" r="2.5" fill="white"/>
+<path d="M20 450L1220 450" stroke="#ccd5e0" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24" y="483" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" fill="#526073" text-anchor="start" font-weight="400">rf   初级输入     ·     df_in_kHz   输入频偏参考（1 V 对应 1 kHz）</text>
+<text x="1214" y="483" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" fill="#934807" text-anchor="end" font-weight="700">V(out) = U₁ − U₂</text>
+</svg>

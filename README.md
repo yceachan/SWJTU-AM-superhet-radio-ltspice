@@ -37,6 +37,7 @@ Welcome studying under guidance of Agents, refuse using agent one shot to comple
 - **lab3** [465 kHz 单管混频器的变频、选频解耦与面包板地弹排障](./notes/sharpen-view/07-single-bjt-465k-mixer-debug.md)
 - **lab 2/4/5** [射随器、22 pF 电容弱耦合等方案的阻抗变换与负载隔离](./notes/sharpen-view/04-impedance-transformation-and-stage-isolation.md)
 - **lab4** [10 nF 电容射极偏置，1 MHz 虚拟地，1 kHz 信号低通的集电极调制信号](./notes/sharpen-view/05-dual-frequency-bypass-collector-modulation.md)
+- **lab4** [二极管检波机制：全波检波与平衡差分检波](./further/00-二极管检波机制/README.md)
 - **lab5** [OTL 甲乙类低失真功放设计](./notes/sharpen-view/06-otl-class-ab-low-distortion-amp.md)
 - **LTspice** [LTspice 高频通信电路仿真与定量测量工作流](./notes/sharpen-view/08-ltspice-basic-use.md)
 
